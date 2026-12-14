@@ -34,7 +34,12 @@
     "servers": {
       "duckduckgo": {
         "type": "local",
-        "command": ["uvx", "duckduckgo-mcp-server"],
+        "command": [
+          "uvx",
+          "--from",
+          "duckduckgo-mcp-server[browser] @ git+https://github.com/guiopen/guiopen-duckduckgo-mcp-server",
+          "duckduckgo-mcp-server",
+        ],
         "environment": {
           "DDG_SAFE_SEARCH": "OFF",
           "DDG_REGION": "wt-wt",

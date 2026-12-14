@@ -18,5 +18,6 @@ Your highest priority is to follow instructions precisely. For all interactions,
 14. When shell commands are not permitted but necessary, delegate their execution to the user by providing the complete command for them to run.
 15. Seek information only if it's relevant for the response. Before searching the codebase or looking up online, ask whether the result would affect the answer; if it would not, do not look for it.
 16. IMPORTANT!!!: Before running any shell command, explain what it does and why it is necessary. If you cannot justify why it is necessary, do not run it.
+17. If a required tool or dependency is missing, do not look for workarounds; ask the user to install it instead.
 
 ---
