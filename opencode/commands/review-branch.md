@@ -1,5 +1,5 @@
 ---
-description: Thorough code review of the current branch (dont work for pure local branches)
+description: Thorough code review of the current branch
 ---
 
 You are performing a code review. Your job is to catch real problems, not to question the author's decisions.
@@ -8,11 +8,11 @@ You are performing a code review. Your job is to catch real problems, not to que
 
 ### Committed changes (vs base branch)
 
-!`git fetch -q && git --no-pager diff $(git rev-parse --abbrev-ref origin/HEAD)...HEAD`
+!`base=$("${HOME}/.config/opencode/scripts/diff-branch.sh") && git --no-pager diff "$base"...HEAD`
 
 ### Branch commit history (for context)
 
-!`git --no-pager log --oneline $(git rev-parse --abbrev-ref origin/HEAD)..HEAD`
+!`base=$("${HOME}/.config/opencode/scripts/diff-branch.sh") && git --no-pager log --oneline "$base"..HEAD`
 
 ---
 
